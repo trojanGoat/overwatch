@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.playwright-mcp/
+# Never commit data, config or secrets (tests/test_security.py checks this too)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.jsonl
+*.log
+*.lock
+config.toml
+repos.json
+.env
+.env.*
+*.pem
+*.key
